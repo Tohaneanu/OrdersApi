@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="OrdersApi.Entities/OrdersApi.Entities.csproj" />
+  <Project Path="OrdersApi.ServiceContracts/OrdersApi.ServiceContracts.csproj" />
+  <Project Path="OrdersApi.Services/OrdersApi.Services.csproj" />
+  <Project Path="OrdersApi.Tests/OrdersApi.Tests.csproj" />
+  <Project Path="OrdersApi/OrdersApi.csproj" />
+</Solution>
